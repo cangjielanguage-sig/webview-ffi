@@ -14,7 +14,7 @@ foreign func webview_run(w: CPointer<Unit>): Int
 foreign func webview_terminate(w: CPointer<Unit>): Int
 
 // extern void webview_dispatch(webview_t w, void (*fn)(webview_t w, void *arg), void *arg);
-foreign func webview_dispatch(w: CPointer<Unit>, fn: CFunc<(Int32) -> Unit>, arg: CPointer<Unit>): Int
+foreign func webview_dispatch(w: CPointer<Unit>, fn: CFunc<(CPointer<Unit>, CPointer<Unit>)->Unit>, arg: CPointer<Unit>): Int
 
 // extern void *webview_get_window(webview_t w);
 foreign func webview_get_window(w: CPointer<Unit>): Int

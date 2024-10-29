@@ -2,9 +2,9 @@
 
 [package]
   cjc-version = "0.56.4"
-  compile-option = "-L ./library/ -l webview"
+  compile-option = ""
   description = "nothing here"
-  link-option = "-rpath /usr/local/lib/"
+  link-option = ""
   name = "webview_sdk"
   output-type = "static"
   src-dir = ""

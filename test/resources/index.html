@@ -11,32 +11,25 @@
 
         // 当文档加载完毕后执行  
         document.addEventListener('DOMContentLoaded', function () {
-            // 更新页面上的计数器显示  
-            updateCountDisplay();
+            document.getElementById('count').innerText = count;
 
             // 为按钮添加点击事件监听器  
-            document.getElementById('incrementButton').addEventListener('click', function () {
+            document.getElementById('incButton').addEventListener('click', function () {
                 hello().then((error) => {
                     console.log("cj 函数完成");
                 });
 
                 count++;
-                // 更新页面上的计数器显示  
-                updateCountDisplay();
+                document.getElementById('count').innerText = count;
             });
         });
-
-        // 更新页面上计数器的显示  
-        function updateCountDisplay() {
-            document.getElementById('countDisplay').innerText = count;
-        }  
     </script>
 </head>
 
 <body>
     <div style="text-align:center; margin-top:100px;">
-        <button id="incrementButton">点击我</button>
-        <p>Count: <span id="countDisplay">0</span></p>
+        <button id="incButton">点击我</button>
+        <p>Count: <span id="count">0</span></p>
     </div>
 </body>
 

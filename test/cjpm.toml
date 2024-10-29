@@ -2,8 +2,8 @@
   webview_sdk = {path = "../"}
 
 [package]
-  cjc-version = "0.53.4"
-  compile-option = "-L ../library/ -l webview"
+  cjc-version = "0.56.4"
+  compile-option = ""
   description = "nothing here"
   name = "test"
   output-type = "executable"
@@ -12,12 +12,14 @@
   version = "1.0.0"
   package-configuration = {}
 
-[target.x86_64-apple-darwin] 
-  link-option = "-rpath ../library/"
-
-
+# 设置依赖的库路径
 [target.aarch64-apple-darwin]
-  link-option = "-rpath ../library/"
+  compile-option = "-L ../library/mac -l webview"
+  link-option = "-rpath ../library/mac"
+  
+[target.x86_64-apple-darwin] 
+  compile-option = "-L ../library/mac -l webview"
+  link-option = "-rpath ../library/mac"
 
 [target.x86_64-w64-mingw32]
-  link-option = "-rpath ../library/ -subsystem windows"
+  link-option = "-rpath ../library/win -subsystem windows"

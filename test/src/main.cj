@@ -5,7 +5,7 @@ import encoding.json.*
 import std.collection.*
 
 main(): Int64 {
-    let w = webview("cangjie webview demo", 630, 500, true)
+    let w = webview("cangjie webview demo", 630, 500, false)
 
     w.setResources("./resources/")
 
