@@ -1,0 +1,23 @@
+[dependencies]
+  webview_sdk = {path = "../"}
+
+[package]
+  cjc-version = "0.53.4"
+  compile-option = "-L ../library/ -l webview"
+  description = "nothing here"
+  name = "test"
+  output-type = "executable"
+  src-dir = ""
+  target-dir = ""
+  version = "1.0.0"
+  package-configuration = {}
+
+[target.x86_64-apple-darwin] 
+  link-option = "-rpath ../library/"
+
+
+[target.aarch64-apple-darwin]
+  link-option = "-rpath ../library/"
+
+[target.x86_64-w64-mingw32]
+  link-option = "-rpath ../library/ -subsystem windows"

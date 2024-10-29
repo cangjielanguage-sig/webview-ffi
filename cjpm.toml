@@ -1,0 +1,13 @@
+[dependencies]
+
+[package]
+  cjc-version = "0.56.4"
+  compile-option = "-L ./library/ -l webview"
+  description = "nothing here"
+  link-option = "-rpath /usr/local/lib/"
+  name = "webview_sdk"
+  output-type = "static"
+  src-dir = ""
+  target-dir = ""
+  version = "1.0.0"
+  package-configuration = {}
