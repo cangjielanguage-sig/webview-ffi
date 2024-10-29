@@ -5,7 +5,7 @@
   compile-option = ""
   description = "nothing here"
   link-option = ""
-  name = "webview_sdk"
+  name = "webview_ffi"
   output-type = "static"
   src-dir = ""
   target-dir = ""

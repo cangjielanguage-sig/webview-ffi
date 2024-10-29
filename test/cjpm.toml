@@ -1,5 +1,5 @@
 [dependencies]
-  webview_sdk = {path = "../"}
+  webview_ffi = {path = "../"}
 
 [package]
   cjc-version = "0.56.4"

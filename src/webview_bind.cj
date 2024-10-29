@@ -1,5 +1,5 @@
 // https://gitcode.com/service/webview-sdk
-package webview_sdk
+package webview_ffi
 
 // extern webview_t webview_create(int debug, void *window);
 foreign func webview_create(debug: Int, wnd: CPointer<Unit>): CPointer<Unit>

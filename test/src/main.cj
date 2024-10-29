@@ -1,6 +1,6 @@
 package test
 
-import webview_sdk.*
+import webview_ffi.*
 import encoding.json.*
 import std.collection.*
 

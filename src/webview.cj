@@ -1,4 +1,4 @@
-package webview_sdk
+package webview_ffi
 
 import net.http.*
 import std.time.*

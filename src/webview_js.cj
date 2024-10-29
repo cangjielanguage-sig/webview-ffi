@@ -1,4 +1,4 @@
-package webview_sdk
+package webview_ffi
 
 import std.collection.HashMap
 import encoding.json.*
