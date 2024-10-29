@@ -2,11 +2,9 @@
 
 测试和验证 webview 的使用
 
-当前仓颉不支持静态编译，需要手动把 webview 依赖放进系统
-
 ## 示例
 
-https://gitcode.com/service/webview-sdk/tree/main/test
+https://gitcode.com/Cangjie-SIG/webview-ffi/tree/main/test
 
 ```bash
 package test
@@ -53,8 +51,10 @@ main(): Int64 {
 
 ### Mac 安装依赖
 
+目录可以修改, 但是需要同步到 cjpm.toml
+
 ```bash
-cp library/libwebview.dylib /usr/local/lib/
+cp library/mac/libwebview.dylib /usr/local/lib/
 ```
 
 ### Windows 安装依赖

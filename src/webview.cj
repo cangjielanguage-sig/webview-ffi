@@ -1,4 +1,3 @@
-// https://gitcode.com/service/webview-sdk
 package webview_sdk
 
 import net.http.*
