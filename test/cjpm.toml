@@ -22,4 +22,5 @@
   link-option = "-rpath ../library/mac"
 
 [target.x86_64-w64-mingw32]
+  compile-option = "-L ../library/win -l webview"
   link-option = "-rpath ../library/win -subsystem windows"
